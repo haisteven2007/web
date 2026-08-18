@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Rực Rỡ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            transition: background 0.5s ease;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            color: #ff4757;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        p {
+            color: #2ed573;
+            font-size: 18px;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        button {
+            background-color: #5352ed;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: #3742fa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Xin chào thế giới! 👋</h1>
+        <p>Đây là trang web nhiều màu sắc đầu tiên của tôi.</p>
+        <button onclick="doiMauNen()">Đổi màu nền</button>
+    </div>
+
+    <script>
+        function doiMauNen() {
+            // Danh sách các dải màu đẹp
+            const mauNen = [
+                "linear-gradient(135deg, #a8ff78 0%, #78ffd6 100%)",
+                "linear-gradient(135deg, #FFD194 0%, #D1973C 100%)",
+                "linear-gradient(135deg, #8A2387 0%, #E94057 50%, #F27121 100%)",
+                "linear-gradient(135deg, #00c6ff 0%, #0072ff 100%)",
+                "linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%)"
+            ];
+            
+            // Chọn ngẫu nhiên 1 dải màu
+            const mauNgauNhien = mauNen[Math.floor(Math.random() * mauNen.length)];
+            
+            // Áp dụng màu mới vào background
+            document.body.style.background = mauNgauNhien;
+        }
+    </script>
+
+</body>
+</html>
